@@ -19,8 +19,44 @@
   }
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero-bg-squares {
+  background-color: #F3F4F6;
+  background-image:
+    linear-gradient(90deg, rgba(175, 204, 92, 0.08) 1px, transparent 2px),
+    linear-gradient(rgba(175, 204, 92, 0.08) 1px, transparent 2px);
+  background-size: 60px 60px;
+  background-position: center;
+  width: 100%;
+}
+
+
+@keyframes bg-move {
+  0% {
+    background-position: 0 0, 0 0;
+  }
+  100% {
+    background-position: 40px 40px, 40px 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-bg-squares {
+    background-size: 50px 50px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-bg-squares {
+    background-size: 25px 25px;
+  }
 }
