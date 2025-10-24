@@ -35,7 +35,7 @@ export default function Faq() {
             <p className="text-base text-gray-600 mb-8 leading-relaxed">
               Still got questions? Feel free to reach out to our support team.
             </p>
-            <button className="bg-[#62C336] text-white font-semibold px-8 py-3 rounded-full hover:opacity-90 transition-opacity shadow-md text-sm md:text-base">
+            <button className="bg-[#45ad15] text-white font-semibold px-8 py-3 rounded-full hover:opacity-90 transition-opacity shadow-md text-sm md:text-base">
               Get in touch
             </button>
           </motion.div>

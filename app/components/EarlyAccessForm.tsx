@@ -43,7 +43,7 @@ export default function EarlyAccessForm() {
             value={formData.name}
             onChange={handleChange}
             required
-            className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#62C336] focus:border-[#62C336] outline-none text-sm bg-white text-black placeholder-gray-600"
+            className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#45ad15] focus:border-[#45ad15] outline-none text-sm bg-white text-black placeholder-gray-600"
           />
           <input
             type="email"
@@ -52,7 +52,7 @@ export default function EarlyAccessForm() {
             value={formData.email}
             onChange={handleChange}
             required
-            className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#62C336] focus:border-[#62C336] outline-none text-sm bg-white text-black placeholder-gray-600"
+            className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#45ad15] focus:border-[#45ad15] outline-none text-sm bg-white text-black placeholder-gray-600"
           />
           <input
             type="text"
@@ -60,7 +60,7 @@ export default function EarlyAccessForm() {
             placeholder="Organization / Company"
             value={formData.organization}
             onChange={handleChange}
-            className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#62C336] focus:border-[#62C336] outline-none text-sm bg-white text-black placeholder-gray-600"
+            className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#45ad15] focus:border-[#45ad15] outline-none text-sm bg-white text-black placeholder-gray-600"
           />
           <div className="relative w-full">
             <select
@@ -68,7 +68,7 @@ export default function EarlyAccessForm() {
               value={formData.role}
               onChange={handleChange}
               required
-              className={`w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#62C336] focus:border-[#62C336] outline-none text-sm bg-white appearance-none ${
+              className={`w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#45ad15] focus:border-[#45ad15] outline-none text-sm bg-white appearance-none ${
                 formData.role === "" ? "text-gray-600" : "text-black"
               }`}
             >
@@ -104,13 +104,13 @@ export default function EarlyAccessForm() {
             value={formData.useCase}
             onChange={handleChange}
             rows={3}
-            className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#62C336] focus:border-[#62C336] outline-none resize-none text-sm bg-white text-black placeholder-gray-600"
+            className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#45ad15] focus:border-[#45ad15] outline-none resize-none text-sm bg-white text-black placeholder-gray-600"
           />
           <motion.button
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.98 }}
             type="submit"
-            className="w-full py-3 bg-[#62C336] text-white font-medium rounded-lg hover:opacity-90 transition-opacity"
+            className="w-full py-3 bg-[#45ad15] text-white font-medium rounded-lg hover:opacity-90 transition-opacity"
           >
             Request Access
           </motion.button>
